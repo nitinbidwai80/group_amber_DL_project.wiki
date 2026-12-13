@@ -1,5 +1,3 @@
-# Brain Tumor Domain Knowledge Guide for ML Engineers
-
 This guide translates core medical concepts from clinical neurology and radiology into practical insights for Machine Learning engineers. Its goal is to help you understand what is inside your MRI dataset, what visual patterns actually matter, and how medical reality should shape your preprocessing, data augmentation, and evaluation choices.
 ## 1. Brain Tumor Basics: What Are We Detecting?
 A brain tumor is an abnormal cluster of cells growing inside the brain or on its protective coverings. Unlike normal cells, which grow, divide, and die in a controlled cycle, tumor cells keep multiplying when they should not.
