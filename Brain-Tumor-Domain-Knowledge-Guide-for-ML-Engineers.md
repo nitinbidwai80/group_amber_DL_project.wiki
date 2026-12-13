@@ -26,12 +26,12 @@ An MRI (Magnetic Resonance Imaging) scanner uses strong magnets and radio waves�
 ### A. MRI Sequences (Why Brightness Changes Across Scans)
 Doctors do not take just one type of MRI picture; they adjust the scanner's settings to highlight different tissues. Each setting is called a sequence. In public ML datasets, scans are often a mix of these sequences:
 
-| MRI Sequence | Plain-English Purpose | How Normal Brain Fluid Looks | How Tumors & Swelling Look |
-| :--- | :--- | :--- | :--- |
-| **T1-weighted (T1)** | Shows crisp, clear brain anatomy. | **Dark / Black** | Tumors usually appear darker grey than normal brain tissue. |
-| **T1 with Contrast (T1C+)** | Most common in tumor datasets. A safe dye (**gadolinium**) is injected into a vein before scanning. | **Dark / Black** | **Bright White.** Fast-growing tumors build leaky blood vessels that soak up the dye, making the tumor "glow." |
-| **T2-weighted (T2)** | Highlights water and fluid buildup. | **Bright White** | Both the tumor and the fluid swelling around it appear bright white. |
-| **FLAIR** | *"Fluid-Attenuated Inversion Recovery"* — a T2 scan that turns normal brain fluid dark so abnormal swelling stands out. | **Dark / Black** | Tumor and surrounding swelling pop out as **bright white patches** against a darker background. |
+| MRI Sequence | Plain-English Purpose | How Normal Brain Fluid Looks | How Tumors & Swelling Look | Labelled Image Examples |
+| :--- | :--- | :--- | :--- | :--- |
+| **T1-weighted (T1)** | Shows crisp, clear brain anatomy. | **Dark / Black** | Tumors usually appear darker grey than normal brain tissue. | • [Labelled Normal Brain Regions on T1 (Wikimedia Commons)](https://commons.wikimedia.org/wiki/File:Brain_regions_on_T1_MRI.png)<br>• [T1 vs. T2 Brain Comparison (MRI Master)](https://mrimaster.com/t1-vs-t2-mri/) |
+| **T1 with Contrast (T1C+)** | Most common in tumor datasets. A safe dye (**gadolinium**) is injected into a vein before scanning. | **Dark / Black** | **Bright White.** Fast-growing tumors build leaky blood vessels that soak up the dye, making the tumor "glow." | • [Arrow-Labelled T1+C vs. FLAIR Tumor (ResearchGate)](https://www.researchgate.net/figure/T1-post-contrast-image-left-and-T2-FLAIR-image-right-after-preprocessing-Arrows_fig7_281777998)<br>• [Annotated T1+C Meningioma & Dural Tail (Radiology Assistant)](https://radiologyassistant.nl/neuroradiology/brain-tumor/systematic-approach) |
+| **T2-weighted (T2)** | Highlights water and fluid buildup. | **Bright White** | Both the tumor and the fluid swelling around it appear bright white. | • [Hover-to-Label T1 vs. T2 Guide (Radiology Masterclass)](https://www.radiologymasterclass.co.uk/tutorials/mri/t1_and_t2_images)<br>• [Arrow-Labelled T2 Tumor & Fluid Cleft (Radiology Assistant)](https://radiologyassistant.nl/neuroradiology/brain-tumor/systematic-approach) |
+| **FLAIR** | *"Fluid-Attenuated Inversion Recovery"* — a T2 scan that turns normal brain fluid dark so abnormal swelling stands out. | **Dark / Black** | Tumor and surrounding swelling pop out as **bright white patches** against a darker background. | • [Side-by-Side FLAIR, T1 & T2 Tumor (NIH / PMC — see Fig. 1 & Fig. 3)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10527911/)<br>• [FLAIR Tissue & Pathology Guide (MRI Master)](https://mrimaster.com/characterise-image-flair/)<br>• [T1 vs. T2 vs. FLAIR Brain Comparison (Case Western Reserve)](https://case.edu/med/neurology/NR/MRI%20Basics.htm) |
 
 ### B. Camera Angles (Anatomical Planes)
 Because an MRI captures a 3D brain as a stack of 2D slices, your dataset will likely contain images sliced from three different angles:
